@@ -1,0 +1,3 @@
+[submodule "croc-mmreg-cordic/ihp13/pdk"]
+	path = croc-mmreg-cordic/ihp13/pdk
+	url = https://github.com/IHP-GmbH/IHP-Open-PDK
